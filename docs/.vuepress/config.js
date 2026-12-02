@@ -1,5 +1,4 @@
-import { path } from '@vuepress/utils'
-import { defaultTheme } from '@vuepress/theme-default'
+import { classicTheme } from '@vuepress/theme-classic'
 import { defineUserConfig } from 'vuepress'
 import { searchPlugin } from '@vuepress/plugin-search'
 import { viteBundler } from '@vuepress/bundler-vite'
@@ -14,7 +13,13 @@ export default defineUserConfig({
   lang: 'en-US',
   head: [['link', { rel: 'icon', href: '/images/favicon.svg' }]],
 
-  bundler: viteBundler(),
+  bundler: viteBundler({
+    viteOptions: {
+      ssr: {
+        noExternal: ['@vuepress/theme-helper']
+      }
+    }
+  }),
 
   locales: {
     '/': {
@@ -32,11 +37,6 @@ export default defineUserConfig({
     }
   },
 
-  clientAppEnhanceFiles: path.resolve(
-    __dirname,
-    './configs/clientAppEnhance.js'
-  ),
-
   extendsMarkdown: (md) => {
     md.use(taskListPlugin)
     md.use(figurePlugin, { figcaption: true })
@@ -49,7 +49,7 @@ export default defineUserConfig({
     markdownOptions.headers.level = [2, 3, 4, 5, 6]
   },
 
-  theme: defaultTheme({
+  theme: classicTheme({
     docsRepo: 'https://github.com/SpeciesFileGroup/taxonworks_doc',
     docsBranch: 'development',
     docsDir: 'docs',
@@ -89,7 +89,7 @@ export default defineUserConfig({
         backToHome: 'Volver al inicio',
 
         openInNewWindow: 'Abrir en nueva ventana',
-        toggleDarkMode: 'Alternar al modo oscuro',
+        toggleColorMode: 'Alternar al modo oscuro',
         toggleSidebar: 'Alternar barra lateral'
       }
     }
@@ -104,6 +104,6 @@ export default defineUserConfig({
     }),
     markdownChartPlugin({
       mermaid: true
-    }),
+    })
   ]
 })

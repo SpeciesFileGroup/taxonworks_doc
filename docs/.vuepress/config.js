@@ -1,4 +1,4 @@
-import { themeClassic } from '@vuepress/theme-classic'
+import { classicTheme } from '@vuepress/theme-classic'
 import { defineUserConfig } from 'vuepress'
 import { searchPlugin } from '@vuepress/plugin-search'
 import { viteBundler } from '@vuepress/bundler-vite'
@@ -13,7 +13,13 @@ export default defineUserConfig({
   lang: 'en-US',
   head: [['link', { rel: 'icon', href: '/images/favicon.svg' }]],
 
-  bundler: viteBundler(),
+  bundler: viteBundler({
+    viteOptions: {
+      ssr: {
+        noExternal: ['@vuepress/theme-helper']
+      }
+    }
+  }),
 
   locales: {
     '/': {
@@ -43,7 +49,7 @@ export default defineUserConfig({
     markdownOptions.headers.level = [2, 3, 4, 5, 6]
   },
 
-  theme: themeClassic({
+  theme: classicTheme({
     docsRepo: 'https://github.com/SpeciesFileGroup/taxonworks_doc',
     docsBranch: 'development',
     docsDir: 'docs',
@@ -98,6 +104,6 @@ export default defineUserConfig({
     }),
     markdownChartPlugin({
       mermaid: true
-    }),
+    })
   ]
 })

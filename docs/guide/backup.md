@@ -27,12 +27,12 @@ Backuping up your data in a TW project currently involves taking action on 3 tas
 8. Note the `Total records (estimate)` only applies when downloading a single database table (not the whole dump).
 
 ### Images
-_Images and Documents downloads follow the same exact same process, just navigate to `Filter Sources`._
+_Images and Documents downloads follow a similar process`._
 
 Depending on the number of images in your project, you may be downloading multiple zipped files. 
 
 1. Navigate to task `Filter Images`
-2. Use the Housekeeping facet and search for all records created at 1900 onwards, that should capture everything.
+2. Use the `Housekeeping` facet and search for all records created at 1900 onwards, that should capture everything.
 3. Click `Filter`, you'll get a typical Filter result, paginated according to the number per page. Extend the page size up to the max allowed.
 4.Cick `Select All` on the top right of the screen.
 5. Go to the `Radial Linker` and Select `Images packager`.
@@ -46,7 +46,7 @@ _Downloading Documents (e.g. pdfs) and the related Source metadata works similar
 2. Scroll down to and Select `with document` and Click `Filter`
 3. Next, on the right side, use the check box to `Select All`
 4. Then, on the right side, use the `Radial Linker` to Select `Documents packager`.
-5. In the `Documents packager` task window, click on each zip file created.
+5. In the `Documents packager` task window, click on each zip file created to download.
 
 ## Considerations
 

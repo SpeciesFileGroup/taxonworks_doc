@@ -27,7 +27,7 @@ Backuping up your data in a TW project currently involves taking action on 3 tas
 8. Note the `Total records (estimate)` only applies when downloading a single database table (not the whole dump).
 
 ### Images
-_Images and Documents downloads follow a similar process`._
+_Images and Documents downloads follow a similar process._
 
 Depending on the number of images in your project, you may be downloading multiple zipped files. 
 

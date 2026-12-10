@@ -1,6 +1,6 @@
 import { classicTheme } from '@vuepress/theme-classic'
 import { defineUserConfig } from 'vuepress'
-import { searchPlugin } from '@vuepress/plugin-search'
+import { headerSearchPlugin } from './plugins/search'
 import { viteBundler } from '@vuepress/bundler-vite'
 import { markdownChartPlugin } from '@vuepress/plugin-markdown-chart'
 import figurePlugin from './plugins/figure'
@@ -96,7 +96,8 @@ export default defineUserConfig({
   }),
 
   plugins: [
-    searchPlugin({
+    headerSearchPlugin({
+      maxSuggestions: 10,
       locales: {
         '/': pluginsLang.en,
         '/es/': pluginsLang.es

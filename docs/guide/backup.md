@@ -34,7 +34,7 @@ Depending on the number of images in your project, you may be downloading multip
 1. Navigate to task `Filter Images`
 2. Use the `Housekeeping` facet and search for all records created at 1900 onwards, that should capture everything.
 3. Click `Filter`, you'll get a typical Filter result, paginated according to the number per page. Extend the page size up to the max allowed.
-4.Cick `Select All` on the top right of the screen.
+4. Click `Select All` on the top right of the screen.
 5. Go to the `Radial Linker` and Select `Images packager`.
 6. In the images packager, the images will be subset to zipped files.  Click to download them.
 
